@@ -1,4 +1,5 @@
 The roof of your home or business is more than just a cover; it's your shield against the elements, protecting you, your loved ones, and your investments. When it comes to ensuring the safety and longevity of your property, the quality of your roof matters. That's where **Colorado Roofing Company** comes into the picture as your premier [**Roofing contractor in Englewood Colorado**](https://goo.gl/maps/357aJAwv9cicbZwh7). We are dedicated to providing top-notch roofing services that you can rely on.
+
 ![](https://lh3.googleusercontent.com/geougc/AF1QipPNRgVA99bzM_076_viioKsaIPv-nxM78TV6nE4=h305-no)
 
 **Why Choose US?**
@@ -29,7 +30,7 @@ When it comes to securing the roof over your head without breaking the bank, loo
 
 **Affordable Roofing Solutions**
 
-Are you searching for reliable but affordable roofing services? If you're looking for [Cheap shingle companies in Englewood CO](https://coloradoroofingcompany.com/), you've found the right place. We are committed to delivering cost-effective roofing solutions without compromising on quality. We believe that everyone deserves a safe and secure roof over their heads. Our commitment to affordability extends to all our services, ensuring that you receive top-notch results that fit your budget.
+Are you searching for reliable but affordable roofing services? If you're looking for [**Cheap shingle companies in Englewood CO**](https://coloradoroofingcompany.com/), you've found the right place. We are committed to delivering cost-effective roofing solutions without compromising on quality. We believe that everyone deserves a safe and secure roof over their heads. Our commitment to affordability extends to all our services, ensuring that you receive top-notch results that fit your budget.
 
 **Metal Roofing Done Right**
 
